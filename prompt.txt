@@ -1,0 +1,58 @@
+Create a complete 2D Graphics Editor in C for terminal execution.
+
+Requirements:
+
+- Use a 30x80 character canvas represented by a 2D array.
+- Support object-oriented style management using structures.
+- Store up to 50 graphical objects.
+- Implement the following shapes:
+  1. Circle
+  2. Rectangle
+  3. Line
+  4. Triangle
+
+Features:
+
+- Add objects to the canvas.
+- Display all objects on the canvas.
+- Delete objects by ID.
+- Clear the entire canvas.
+- List all objects with their parameters and status.
+- Redraw the canvas whenever an object is added or deleted.
+- Maintain an object registry using a structure array.
+
+Drawing Algorithms:
+
+- Circle: Midpoint Circle Algorithm.
+- Line: Bresenham Line Algorithm.
+- Rectangle: Edge drawing using horizontal and vertical lines.
+- Triangle: Draw three lines between the vertices.
+
+Technical Requirements:
+
+- Use structures to represent graphical objects.
+- Store object type, coordinates, radius, status, and additional parameters.
+- Implement boundary checking for canvas coordinates.
+- Separate functionality into modular functions.
+- Use robust integer input validation.
+- Maintain active/deleted status for each object.
+
+Menu Options:
+
+1. Add Object
+2. Delete Object
+3. Display Canvas
+4. List Objects
+5. Clear All
+0. Exit
+
+Additional Requirements:
+
+- Compatible with GCC on Windows and Linux.
+- Use only standard C libraries.
+- Follow modular programming principles.
+- Include detailed comments for every major function.
+- Keep the code around 300-500 lines.
+- Provide clean console output with ASCII borders around the canvas.
+
+The final result should behave like a miniature terminal-based graphics editor capable of creating, storing, displaying, and deleting geometric objects.
